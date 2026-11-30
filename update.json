@@ -1,11 +1,11 @@
 {
   "payload": {
     "kind": "gro-update-v1",
-    "version": "3.6.18",
-    "url": "https://github.com/Gregskm/gro-studio-updates/releases/download/v3.6.18/GRO_Studio_Universal_3.6.18.exe",
-    "sha256": "9cdbf34f5e28e0d3bd32e30d13d589637762471a5a5ddb8dd7961a237e1949c2",
-    "size": 36365312,
-    "notes": "На узкой панели подложки исправлены карточки «Карта» и «Спутник». Значок, название, подписи OpenStreetMap и «Снимки и ортофото», а также отметка выбора читаются в светлой и тёмной темах. При увеличении масштаба подписи переносятся."
+    "version": "3.6.19",
+    "url": "https://github.com/Gregskm/gro-studio-updates/releases/download/v3.6.19/GRO_Studio_Universal_3.6.19.exe",
+    "sha256": "51589c12851c6362c16b11c34bce5d7963214482fa19f10dd231ef7147f5f2cf",
+    "size": 36367872,
+    "notes": "Журналы SDR33 теперь принимают стоянку 02TP с заданными именем и высотой прибора и пустыми XYZ. Измерения сохраняются, координаты и исходный статус не подставляются. Редактор строк открывает запись с ошибкой и позволяет проверить исправление повторным чтением."
   },
-  "signature": "4e52a4e8af45ff758bc97e9dc8eaf9e5c637208ada563ac77dd16abb1dfedd6cc7a9aa155cfaff882969d9fa651620189bfc483536ab546b11b8898e91c1cc00"
+  "signature": "92f49e8d4d54aeac81fddd69b931377f63b6906015e08dc6bf359d46ce9dc4af927d550da35c5c0689ef6a52a80f9be2ee47c512b9e17d72fc84fce8ff349100"
 }
