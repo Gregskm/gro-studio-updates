@@ -1,11 +1,11 @@
 {
   "payload": {
     "kind": "gro-update-v1",
-    "version": "3.6.19",
-    "url": "https://github.com/Gregskm/gro-studio-updates/releases/download/v3.6.19/GRO_Studio_Universal_3.6.19.exe",
-    "sha256": "51589c12851c6362c16b11c34bce5d7963214482fa19f10dd231ef7147f5f2cf",
-    "size": 36367872,
-    "notes": "Журналы SDR33 теперь принимают стоянку 02TP с заданными именем и высотой прибора и пустыми XYZ. Измерения сохраняются, координаты и исходный статус не подставляются. Редактор строк открывает запись с ошибкой и позволяет проверить исправление повторным чтением."
+    "version": "3.6.20",
+    "url": "https://github.com/Gregskm/gro-studio-updates/releases/download/v3.6.20/GRO_Studio_Universal_3.6.20.exe",
+    "sha256": "fd428ec5e046eea24a3aca91ba19d4f74a5f32b2816583c7e3f18e711f82fed0",
+    "size": 36439552,
+    "notes": "Добавлен бесплатный пробный период на 7 дней."
   },
-  "signature": "92f49e8d4d54aeac81fddd69b931377f63b6906015e08dc6bf359d46ce9dc4af927d550da35c5c0689ef6a52a80f9be2ee47c512b9e17d72fc84fce8ff349100"
+  "signature": "60b1693a6ea84ca2cc671670de4003addb9744c364b166c4d5a397cffb3855e1ef83615d4c63bc982fee60c131a0a995cf79a5dc642b3957d73a787294f58609"
 }
